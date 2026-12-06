@@ -1,0 +1,10 @@
+{
+  "name": "agent-consent-gate",
+  "version": "1.0.0",
+  "description": "A consent gate for agent-to-agent calls: a person signs in with any OpenID Connect provider, approves one named request, and the calling agent gets a single-use token for exactly that request. Demo: public-record lookups.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": { "start": "node src/server.js", "test": "node --test test/" },
+  "dependencies": { "jose": "^5.9.0" }
+}
